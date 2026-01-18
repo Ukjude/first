@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,12 +10,12 @@
 <body  class=" text-md md:text-lg font-normal bg-neutral-100">
   <header class="bg-red-600 text-white ">
       <nav class="flex justify-between px-12 h-16 lg:gap-8 ">
-        <a href="" class="md:w-19 lg:w-20 lg:md-24 w-16 h-16 xl:mr-96  lg:mr-52"><img src="./images/liverlogo.png" alt=""></a>
+        <a href="#hero-section" class="md:w-19 lg:w-20 lg:md-24 w-16 h-16 xl:mr-96  lg:mr-52"><img src="./images/liverlogo.png" alt=""></a>
         <div class="dropdown-menu absolute -top-full left-0 max-lg:bg-red-600 w-full flex flex-col gap-6 items-center py-2 text-lg font-bold lg:static lg:flex-row lg:justify-between">
         <ul class="flex flex-col items-center gap-6 lg:flex-row  lg:gap-8">
-          <li class="hover:text-slate-800"><a href="">Home</a></li>
-          <li class="hover:text-slate-800" ><a href="">Features</a></li>
-          <li class="hover:text-slate-800"> <a href="">Market</a></li>
+          <li class="hover:text-slate-800"><a href="#hero-section">Home</a></li>
+          <li class="hover:text-slate-800" ><a href="#feature-section">Features</a></li>
+          <li class="hover:text-slate-800"> <a href="#market-section">Market</a></li>
         </ul>
 
         <div class="flex flex-col items-center gap-6 lg:flex-row lg:gap-8">
@@ -37,7 +37,7 @@ toggleBtn.addEventListener("click",() =>{
 })
     </script>
   <div class="px-5 md:px-0  container mx-auto ">
-        <section class="md:h-1/4 md:px-5 lg:h-1/4 2xl:h-1/4 xl:h-1/4 items-center    justify-items-center grid md:grid-cols-2 ">
+        <section id="hero-section" class="md:h-1/4 md:px-5 lg:h-1/4 2xl:h-1/4 xl:h-1/4 items-center    justify-items-center grid md:grid-cols-2 ">
          <div>
             <h1 class="text-4xl  md:text-6xl font-bold text-slate-800 tracking-tight mb-4">Mohamed Salah is a prolific Egyptian forward and club legend for Liverpool FC, known for his exceptional speed and record-breaking goal-scoring in the Premier League</h1>
             <p class=" mb-4">Mohamed Salah is a prolific Egyptian forward and Liverpool FC legend, celebrated for his exceptional speed, dribbling, and goal-scoring abilities, who has won numerous major trophies and individual accolades, including multiple Premier League Golden Boots and the Champions League.</p>
@@ -50,7 +50,7 @@ toggleBtn.addEventListener("click",() =>{
         </section>
     </div>
     <main class="mt-1.5">
-        <section class="bg-red-600">
+        <section id="feature-section" class="bg-red-600">
             <div class=" py-24 sm:py-32">
   <div class="mx-auto max-w-7xl px-6 lg:px-8">
     <div class="mx-auto max-w-2xl lg:text-center">
@@ -115,7 +115,7 @@ toggleBtn.addEventListener("click",() =>{
 </div>
 
         </section>
-<section class="flex justify-center mt-10 mb-24">
+<section id="market-section"   class="flex justify-center mt-10 mb-24">
   <div class="bg-neutral-400 max-w-3xl rounded-md p-12 text-center">
     <h2 class="text-4xl mb-4 font-bold tracking-tight text-pretty text-white  sm:text-5xl lg:text-balance">It's time to boost your career</h2>
     <p class="text-white mb-4">Get a chance to meet Mo Salaah</p>
